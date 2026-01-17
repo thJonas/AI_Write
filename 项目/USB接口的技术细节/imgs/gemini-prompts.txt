@@ -1,0 +1,20 @@
+=== 图片1: illustration-cc-voltage-divider.png ===
+Create a tech-style circuit diagram showing USB Type-C CC pin voltage divider. Horizontal layout on dark gray background. Left side: glowing blue 5V node. Center: bright cyan CC pin between two resistors (Rp and Rd), showing ~3V detection voltage. Right side: dark GND node. Circuit traces with neon cyan glow, geometric grid background. Include Chinese labels: "5V (VBUS)", "Rp (上拉电阻)", "CC引脚", "Rd (下拉电阻)", "GND", "检测电压: ~3V". Modern tech aesthetic with purple accents.
+
+=== 图片2: illustration-drp-toggle-timeline.png ===
+Create an oscilloscope-style waveform diagram showing DRP Toggle timing. Horizontal timeline from 0ms to 150ms. Square wave alternating between 5V (cyan glow) and 0V (purple glow). Below waveform, label states: "Rp (伸手)" for high, "Rd (感知)" for low. Show 50ms period. Dark gray background with digital grid. Clean technical measurement style with glowing traces.
+
+=== 图片3: illustration-handshake-metaphor.png ===
+Create a minimalist tech metaphor illustration on near-black background. Two geometric human silhouettes outlined in neon. Left figure (charger) in cyan with extended glowing hand, labeled "充电器 (固定角色)" and "一直伸手 (Rp)". Right figure (phone) in purple showing overlapping states, labeled "手机 (DRP设备)" and "伸手 ⇄ 感知". Glowing connection lines between them. Text "50ms切换". Sci-fi aesthetic with geometric decorations.
+
+=== 图片4: illustration-usb-pd-negotiation.png ===
+Create a vertical flowchart showing USB PD negotiation protocol. Dark gray background with circuit grid. Left column "电源端" (Source), right "受电端" (Sink). Five steps with glowing arrows: 1) "Source Capabilities (PDO列表)" flowing right in cyan, 2) "Request (20V @ 3.25A)" flowing left, 3) "Accept" flowing right in green, 4) "电压切换 (5V → 20V)" internal, 5) "PS_RDY → 开始充电" flowing right. Hexagonal nodes with glow effects. Tech data flow style.
+
+=== 图片5: illustration-role-swap.png ===
+Create a tech-style comparison diagram showing Type-C role swap. Dark gray background. Top section "初始状态": laptop icon labeled "笔记本: Source (供电) + DFP (主机)", phone icon "手机: Sink (受电) + UFP (设备)", connected by cable. Green lightning arrow (power) left-to-right, cyan bidirectional arrows (data). Bottom section "交换后": same devices, laptop "Source (供电) + UFP (设备)", phone "Sink (受电) + DFP (主机)". Power unchanged, data reversed. Center label "DR_Swap (数据角色交换)". Geometric style emphasizing independent role switching.
+
+=== 使用说明 ===
+1. 复制每个prompt到Gemini
+2. 生成图片后下载
+3. 重命名为对应的文件名（如 illustration-cc-voltage-divider.png）
+4. 保存到 项目/USB接口的技术细节/imgs/ 目录

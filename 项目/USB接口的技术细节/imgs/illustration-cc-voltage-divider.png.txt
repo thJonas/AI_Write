@@ -1,0 +1,18 @@
+Tech-style circuit diagram showing USB Type-C CC pin voltage divider circuit:
+
+Horizontal layout on dark gray background (#1A202C):
+- Left side: Glowing blue node labeled "5V (VBUS)" with neon cyan glow
+- Connected by glowing circuit trace to: Resistor symbol labeled "Rp (上拉电阻)" 
+- Center: Bright cyan highlighted detection point labeled "CC引脚" with voltage annotation "检测电压: ~3V"
+- Connected to: Resistor symbol labeled "Rd (下拉电阻)"
+- Right side: Dark node labeled "GND"
+
+Visual style:
+- Circuit traces with neon glow effect in electric cyan (#00D4FF)
+- Nodes as glowing circles
+- Geometric grid pattern in background
+- Current direction arrows
+- Clean, modern tech aesthetic with purple (#6B46C1) accents
+- All text in Chinese as labeled above
+
+The illustration should convey how voltage divider works for Type-C role detection through resistor values.

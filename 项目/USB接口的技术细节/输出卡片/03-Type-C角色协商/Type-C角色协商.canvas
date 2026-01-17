@@ -1,0 +1,11 @@
+{
+	"nodes":[
+		{"id":"card-01","type":"file","file":"vibe-writing/项目/USB接口的技术细节/输出卡片/03-Type-C角色协商/01-CC引脚的电阻游戏.md","x":100,"y":100,"width":800,"height":600,"color":"2"},
+		{"id":"card-02","type":"file","file":"vibe-writing/项目/USB接口的技术细节/输出卡片/03-Type-C角色协商/02-DRP的摇摆机制.md","x":100,"y":900,"width":800,"height":900,"color":"2"},
+		{"id":"card-03","type":"file","file":"vibe-writing/项目/USB接口的技术细节/输出卡片/03-Type-C角色协商/03-USB-PD协议突破15W限制.md","x":100,"y":2000,"width":800,"height":1100,"color":"2"}
+	],
+	"edges":[
+		{"id":"edge-01-02","fromNode":"card-01","fromSide":"bottom","toNode":"card-02","toSide":"top","label":"DRP设备的CC引脚既不能只接Rp也不能只接Rd，这个矛盾怎么解决？"},
+		{"id":"edge-02-03","fromNode":"card-02","fromSide":"bottom","toNode":"card-03","toSide":"top","label":"硬件检测只能提供15W功率，笔记本需要45W-100W怎么办？"}
+	]
+}
